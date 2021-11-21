@@ -1,33 +1,32 @@
-splitting out, shorthand names:
-* Jen
-* JP
+# Tasks
 
-Ixnay on Tkinter for now :-)
+* [JP] ShapeFactory class
+* [JP] Shape class
+* [Jen] Shape subclasses
+* [Jen] DrawingProgram class
+  * [JP] sort_shapes()
+* [Jen] DrawingProgramIterator class
+  * code was on-screen during 11/20 lecture
+  * also in book
+* [Jen] DrawingProgramMain class
+* [JP] unit-tests
+  * [ ] ShapeFactory
+  * [ ] Shape
+  * [ ] Shape subclasses
+  * [ ] DrawingProgram
+    * [JP] sort_shapes()
+  * [ ] DrawingProgramIterator
+  * [ ] ?? DrawingProgramMain
+    * Not clear whether lends itself to unit-testing
 
-Unit-test
- * pytest...?
+# Comments
 
-[JP] ShapeFactory class
+## GUI extra-credit
 
-[JP] Shape class
+For now, ixnay on Tkinter (or other) since extra-credit not mentioned, and short on time.
 
-[Jen] Shape subclasses
+## Unit-test
 
-[Jen] DrawingProgram class
-  [JP] sort_shapes()
+`pytest`...? iirc, is part of Python standard lib; if not, easy to install.
 
-[Jen] DrawingProgramIterator class
- * code was on-screen during 11/20 lecture
- * also in book
-
-[Jen] DrawingProgramMain class
-
-[ ] unit-tests
-  [ ] ShapeFactory
-  [ ] Shape
-  [ ] Shape subclasses
-  [ ] DrawingProgram
-    [ ] sort_shapes()
-  [ ] DrawingProgramIterator
-  [ ] ?? DrawingProgramMain
-    * not clear whether lends itself to unit-testing
+Not clear whether `DrawingProgramMain` needs test, or even could be since it brings together so many pieces.
