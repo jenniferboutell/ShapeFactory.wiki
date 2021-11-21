@@ -1,6 +1,7 @@
 # Assignment 4: Inheritance, Composition and More Patterns
 
-Due: Wednesday by 11:59pm 
+Due: Wednesday by 11:59pm
+
 Points: 150
 
 # Purpose
@@ -24,34 +25,36 @@ Satisfies the following course objectives
 
 Your team will create a program that has
 * `DrawingProgram` class that holds a list/collection of shapes.
-* An inheritance hierarchy of Shapes. The base `Shape` will be an abstract class.
+* `Shape` base class and an inheritance hierarchy of Shapes. `Shape` itself will be an abstract class.
 
 Here are the attributes (data) and behaviors (methods) of each class:
 
-## DrawingProgram
+## DrawingProgram class
 
-Attributes (instance fields/data):
-* a list/collection of Shapes
+Attributes:
+* a list/collection of `Shape` objects
 * any other data you feel is necessary for the class
 
-Behaviors (methods):
+Behaviors:
 * a constructor/init that can be passed a list of Shapes or nothing at all
-* add_shape(Shape): a method that adds a Shape
-* remove_shape(Shape): a method that removes ALL shapes that match the one passed as a parameter -- it should return in integer value to signify how many of that shape was removed
-* print_shape(Shape): prints all shapes that match the type of the shape passed in
-* sort_shapes(): sorts the list/collection of shapes
+* `add_shape(Shape)`: a method that adds a Shape
+* `remove_shape(Shape)`: a method that removes ALL shapes that match the one passed as a parameter
+  * should return in integer value to signify how many of that shape was removed
+* `print_shape(Shape)`: prints all shapes that match the type of the shape passed in
+* `sort_shapes()`: sorts the list/collection of shapes
   * you must use a sort that runs in O(nlogn) for its worst case
   * shapes will be sorted first by name, then by area if names are same
-* __str__: returns a string representation of each of the shapes -- each shape will be separated from others by a newline (\n)
-* get_shape(index): returns the shape at the specified index
-* set_shape(index, Shape): replaces the shape at the specified index
+* `__str__`: returns a string representation of each of the shapes
+  * each shape will be separated from others by a newline (`\n`)
+* `get_shape(index)`: returns the shape at the specified index
+* `set_shape(index, Shape)`: replaces the shape at the specified index
 * ...any other behaviors you feel are necessary for the class
 
-## DrawingProgramIterator
+## DrawingProgramIterator class
 
-Write a `DrawingProgramIterator` class that provides the ability to iterate across the collection of shapes in `DrawingProgram` using a `for` loop.
+Provides the ability to iterate across the collection of shapes in `DrawingProgram` using a `for` loop.
 
-See notes/slides on Iterator as well as book chapter "The Iterator Pattern" and the section "The Iterator Protocol"
+See notes/slides on Iterator as well as book chapter "The Iterator Pattern" and the section "The Iterator Protocol".
 
 Assuming `drawing_program = DrawingProgram()`, the following code should work:
 ```
@@ -69,9 +72,9 @@ Attributes
 Behaviors
 * property to get the name of the shape
   * from book see chapter "When to Use Object Oriented Programming" and section titled "Adding behaviors to class data with properties"
-* area(): abstract method that will return the area of the given shape
-* perimeter(): abstract method that will return the perimeter of the given shape
-* draw(): prints the name of the shape followed by the area and perimeter of the shape formatted as follows:
+* `area()`: abstract method that will return the area of the given shape
+* `perimeter()`: abstract method that will return the perimeter of the given shape
+* `draw()`: prints the name of the shape followed by the area and perimeter of the shape formatted as follows:
   * "name_of_shape, area: value_of_area, perimeter: value_of_perimeter"
   * e.g.: `Circle, area: 3.141592653589793, perimeter: 6.283185307179586`
   * Note that building a `__str__` method would allow `draw()` to call this method and print out the results :-)
@@ -81,34 +84,34 @@ NOTE: since you are going to have to sort shapes in `DrawingProgram` you will li
 
 ## Child classes of Shape
 
-`Shape` should have the following child classes. Each of these classes should provide specific implementations of area and perimeter as necessary. Provide specific data for each child class as necessary.
+`Shape` should have the following child classes:
+ * `Circle`
+ * `Square`
+ * `Rectangle`
+ * `Triangle`
 
- * Circle
- * Square
- * Rectangle
- * Triangle
+Each of these classes should provide specific implementations of area and perimeter as necessary. Provide specific data for each child class as necessary.
 
+## ShapeFactory class
 
-## ShapeFactory
+Responsible for creating shapes. Anything that wants a shape *should* do it through `ShapeFactory`. This class will have a method (or methods if you want) to create appropriate shapes.  
 
-Also create a `ShapeFactory` class. It will be responsible for creating shapes. Anything that wants a shape *should* do it through the ShapeFactory. This class will have a method (or methods if you want) to create appropriate shapes.  
-
-Attributes/data
+Attributes:
 * as you deem necessary; none may be needed
 
-Behaviors (method(s))
-* create_shape(shape name, shape data): creates a shape of the specified type using the necessary data for building that shape and returns that shape
+Behaviors:
+* `create_shape(shape name, shape data)`: creates a shape of the specified type using the necessary data for building that shape and returns that shape
   * e.g.: `my_shape = ShapeFactory.create_shape("Circle", 2.0)`, where 2.0 is the radius of the circle
   * e.g.: `my_shape = ShapeFactory.create_shape("Rectangle", 2.0, 4.0)`, where 2.0 is length and 4.0 is width
   * Place the `@staticmethod` decorator/annotation on top of your `create_shape` definition to allow you to call it as shown in above examples
 
-NOTE: If you would like, you **can instead have individual create methods** for circle, square, triangle, and rectangle. This will get rid of the need for a big nested if-else inside `create_shape`. Thus you could have `create_circle`, `create_square`, etc.
+NOTE: If you would like, you **can instead have individual create methods** for each `Shape` child class. This will get rid of the need for a big nested if-else inside `create_shape`. Thus you could have `create_circle`, `create_square`, etc.
 
 For the intents and purposes of this assignment, all shapes should be created via `ShapeFactory`. Thus any adding of shapes to your `DrawingProgram` class object must be done through `ShapeFactory`. This may seem cumbersome, but the point is to leave object creation to a single class. It encapsulates how to create the objects you need.
 
-## DrawinProgramMain
+## DrawinProgramMain class
 
-Create a class called `DrawingProgramMain` that:
+Top-level class that exercises all of the above:
 * Creates a `DrawingProgram`
 * Adds shapes to it
 * Sorts the shapes
