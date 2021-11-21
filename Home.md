@@ -62,14 +62,14 @@ for shape in drawing_program:
   print(shape)
 ```
 
-## Shape (base class)
+## Shape base class
 
 Must use `import abc`. See book chapter "When objects are Alike" and section titled "Abstract Base Classes".
 
-Attributes
+Attributes:
 * name of shape
 
-Behaviors
+Behaviors:
 * property to get the name of the shape
   * from book see chapter "When to Use Object Oriented Programming" and section titled "Adding behaviors to class data with properties"
 * `area()`: abstract method that will return the area of the given shape
@@ -82,7 +82,7 @@ Behaviors
 
 NOTE: since you are going to have to sort shapes in `DrawingProgram` you will likely want to provide necessary features to make it easy to sort your shapes.
 
-## Child classes of Shape
+## Shape child classes
 
 `Shape` should have the following child classes:
  * `Circle`
