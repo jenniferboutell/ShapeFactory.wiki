@@ -1,5 +1,7 @@
 # Assignment 4: Inheritance, Composition and More Patterns
 
+[Original description on Canvas](https://canvas.uw.edu/courses/1484480/assignments/6425720)
+
 Due: Wednesday by 11:59pm
 
 Points: 150
