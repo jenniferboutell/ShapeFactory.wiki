@@ -20,7 +20,7 @@
     * Not clear whether lends itself to unit-testing
 * [JP] UML diagram
 * [ ] readme.txt
-* [ ] docstrings in comments
+* [ ] docstrings for classes, methods
 
 # Comments
 
