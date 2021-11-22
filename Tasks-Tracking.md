@@ -34,14 +34,16 @@ Must be O(n*log(n))... ergo: merge or heap.
 
 ## remove_shape() param, matching behavior
 
-Listed in description as `remove_shape(Shape)`,
+Listed with API `remove_shape(Shape)` but description "removes ALL shapes that match the one passed as a parameter".
 
 **Need clarification from Tom on intent!**
 
-What is the param?
+What exactly is the param?
 * A `Shape` subclass, e.g. `Triangle` class itself?
 * A string corresponding to a Shape subclass, e.g. `"Triangle"`?
 * An instance of such a subclass?
+
+In theory, could support all three possibilities. But likely only one meaning is intended.
 
 If an instance, what constitutes a match:
 * All instances of that class, e.g. all `Triangle` instances?
