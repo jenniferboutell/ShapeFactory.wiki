@@ -26,7 +26,7 @@
 * [ ] file with output from program run
 * [ ] assemble zip archive
 
-# Big rocks, sticky widgets
+# Issues
 
 ## sort_shapes()
 
