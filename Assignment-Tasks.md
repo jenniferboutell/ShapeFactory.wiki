@@ -16,11 +16,19 @@
   * [ ] DrawingProgram
     * [JP] sort_shapes()
   * [ ] DrawingProgramIterator
-  * [ ] ?? DrawingProgramMain
+  * x - DrawingProgramMain
     * Not clear whether lends itself to unit-testing
 * [JP] UML diagram
 * [ ] readme.txt
 * [ ] docstrings for classes, methods
+
+## Big rocks, sticky widgets
+
+* sort_shapes() - must be O(n*log(n))... ergo: merge or heap.
+
+* remove_shape(Shape) - is that a Shape subclass (e.g. all Triangle), or all objects == given object?
+  * If the latter, will need to implement __eq__().
+  * **Need clarification from Tom on intent**
 
 # Comments
 
