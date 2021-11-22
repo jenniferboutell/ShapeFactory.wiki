@@ -111,7 +111,7 @@ NOTE: If you would like, you **can instead have individual create methods** for 
 
 For the intents and purposes of this assignment, all shapes should be created via `ShapeFactory`. Thus any adding of shapes to your `DrawingProgram` class object must be done through `ShapeFactory`. This may seem cumbersome, but the point is to leave object creation to a single class. It encapsulates how to create the objects you need.
 
-## DrawinProgramMain class
+## DrawingProgramMain class
 
 Top-level class that exercises all of the above:
 * Creates a `DrawingProgram`
