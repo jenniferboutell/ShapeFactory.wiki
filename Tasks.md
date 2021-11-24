@@ -1,10 +1,10 @@
-# Tasks
+# Functionality
 
-Implementation
-* [JP] `ShapeFactory` class
 * [JP] `Shape` class
 * [Jen,JP] `Shape` subclasses
   * Remember that `Square` can be a subclass of `Rectangle`!
+* [JP] `ShapeFactory` class
+
 * [Jen,JP] `DrawingProgram` class
   * [Jen] `sort_shapes()` using Merge Sort
 * [Jen,JP] `DrawingProgramIterator` class
@@ -14,7 +14,8 @@ Implementation
 
 **[JP] Ugh, update `remove_shape()`, and then aaaall the code that relies on it.**
 
-Unit-tests
+# Unit-tests
+
 * [JP] `ShapeFactory`
 * [JP] `Shape` base class...?
   * Is abstract class, so not clear how this makes sense...
@@ -24,6 +25,8 @@ Unit-tests
 * [_] `DrawingProgramIterator`
   * Mind correct test framework syntax for exceptions involves `with`
 * [_] `DrawingProgramMain`
+
+# Miscellany
 
 * [Jen] docstrings present in all classes, methods
 * [Jen] UML diagram
