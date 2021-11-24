@@ -2,13 +2,13 @@
 
 Must be `O(n*log(n))`... ergo: Merge or Heap.
 
-# `remove_shape()` param, matching behavior
+# `remove_shape()` ubclear param, matching behavior
 
-[Asked Tom for clarification](https://uwtgc-sde2021-2022.slack.com/archives/C02FT10SA2Y/p1637733798062500)
+Needed to [asked Tom for clarification](https://uwtgc-sde2021-2022.slack.com/archives/C02FT10SA2Y/p1637733798062500)
+
+Points of uncertainty described below. [Received clarification](https://uwtgc-sde2021-2022.slack.com/archives/C02FT10SA2Y/p1637774251071300)... albeit the same day the assignment is due, so had to scramble to adjust code.
 
 Listed with API `remove_shape(Shape)` but description "removes ALL shapes that match the one passed as a parameter".
-
-**Need clarification from Tom on intent!**
 
 First: what exactly is the param?
 * A `Shape` subclass, e.g. `Triangle` class itself?
@@ -24,9 +24,15 @@ Second: if an instance, what constitutes a match?
   * Would each Shape subclass need to implement `__eq__()`, or will default one suffice?
   * Iirc, default behaves in this manner. But need to confirm.
 
-Important context: `print_shape(Shape)` description is less ambiguous, and suggests the answer:
+Red herring: `print_shape(Shape)` description is less ambiguous, and *seemed* to suggest the answer:
 * Param is an instance.
 * Only type needs to match.
+
+However, authoritative answer from Tom:
+* Param is an instance.
+* Match means "identical".
+
+Although... **"identical" left ambiguous**: Exact same object (reference) versus equivalence (all attributes)?
 
 # Unit-test
 
