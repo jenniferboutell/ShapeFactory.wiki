@@ -1,10 +1,8 @@
-# Issues
-
-## `sort_shapes()`
+# `sort_shapes()`
 
 Must be `O(n*log(n))`... ergo: Merge or Heap.
 
-## `remove_shape()` param, matching behavior
+# `remove_shape()` param, matching behavior
 
 [Asked Tom for clarification](https://uwtgc-sde2021-2022.slack.com/archives/C02FT10SA2Y/p1637733798062500)
 
@@ -30,7 +28,7 @@ Important context: `print_shape(Shape)` description is less ambiguous, and sugge
 * Parama is an instance.
 * Only type needs to match.
 
-## Unit-test
+# Unit-test
 
 What test framework to use?
 * `unittest` - part of standard library
@@ -43,9 +41,3 @@ Tom discussed use of mock implementations of classes used by the class under tes
 * Only example given was `Shape` subclass `MockShape`, that would simply return a static value (e.g. zero) for area, perimeter, etc.
 
 Note that `DrawingProgramMain` is exempt from testing.
-
-# Comments
-
-## GUI extra-credit
-
-For now, don't bother with Tkinter (or other) since extra-credit not mentioned. Plus, we are pressed for time.
