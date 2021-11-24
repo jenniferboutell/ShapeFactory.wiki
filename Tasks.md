@@ -12,6 +12,8 @@ Implementation
   * also example in book, referenced in lecture
 * [Jen,JP] `DrawingProgramMain` class
 
+**[JP] Ugh, update `remove_shape()`, and then aaaall the code that relies on it.**
+
 Unit-tests
 * [JP] `ShapeFactory`
 * [JP] `Shape` base class...?
@@ -23,8 +25,8 @@ Unit-tests
   * Mind correct test framework syntax for exceptions involves `with`
 * [_] `DrawingProgramMain`
 
-* [_] docstrings present in all classes, methods
-* [JP] UML diagram
+* [Jen] docstrings present in all classes, methods
+* [Jen] UML diagram
 * [_] `readme.txt`
 * [_] file with output from unit-tests run
 * [_] file with output from program run
