@@ -25,14 +25,14 @@ Second: if an instance, what constitutes a match?
   * Iirc, default behaves in this manner. But need to confirm.
 
 Important context: `print_shape(Shape)` description is less ambiguous, and suggests the answer:
-* Parama is an instance.
+* Param is an instance.
 * Only type needs to match.
 
 # Unit-test
 
 What test framework to use?
-* `unittest` - part of standard library
-* `pytest` - third-party, but extremely popular
+* `[unittest](https://docs.python.org/3.9/library/unittest.html)` - part of standard library
+* `[pytest](https://docs.pytest.org/)` - third-party, but extremely popular
   * Simpler syntax
   * **Supports capturing stdout for use in test assertions**
 * Check what Tom used in prior assignments, e.g. ClockShop.
