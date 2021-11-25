@@ -2,7 +2,7 @@
 
 Must be `O(n*log(n))`... ergo: Merge or Heap.
 
-# `remove_shape()` ubclear param, matching behavior
+# `remove_shape()` unclear param, matching behavior
 
 Needed to [asked Tom for clarification](https://uwtgc-sde2021-2022.slack.com/archives/C02FT10SA2Y/p1637733798062500)
 
