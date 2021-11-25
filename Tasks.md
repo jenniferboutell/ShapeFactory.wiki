@@ -12,25 +12,22 @@
   * also example in book, referenced in lecture
 * [Jen,JP] `DrawingProgramMain` class
 
-**[JP] Ugh, update `remove_shape()`, and then aaaall the code that relies on it.**
-
 # Unit-tests
 
 * [JP] `ShapeFactory`
-* [JP] `Shape` base class...?
-  * Is abstract class, so not clear how this makes sense...
+* [JP] `Shape` base class
+  * Use "mock" subclass shape to test
 * [JP] `Shape` subclasses
-* [_] `DrawingProgram`
-  * [_] `sort_shapes()`
-* [_] `DrawingProgramIterator`
+* [Jen,JP] `DrawingProgram`
+  * [Jen,JP] `sort_shapes()`
+* [JP] `DrawingProgramIterator`
   * Mind correct test framework syntax for exceptions involves `with`
-* [_] `DrawingProgramMain`
 
 # Miscellany
 
 * [Jen] docstrings present in all classes, methods
 * [Jen] UML diagram
-* [_] `readme.txt`
-* [_] file with output from unit-tests run
-* [_] file with output from program run
-* [_] assemble zip archive
+* [Jen] `readme.txt`
+* [Jen] file with output from unit-tests run
+* [JP] file with output from program run
+* [Jen] assemble zip archive
