@@ -32,7 +32,10 @@ However, authoritative answer from Tom:
 * Param is an instance.
 * Match means "identical".
 
-Although... **"identical" left ambiguous**: Exact same object (reference) versus equivalence (all attributes)?
+Although... **"identical" left ambiguous**:
+* Exact same object (reference)?
+* Equivalence of all attributes, in same order, i.e. `length==length and width==width`)?
+* Equivalence of all attributes, order unimportant, i.e. `{length,width}=={width,length}`?
 
 # Unit-test
 
